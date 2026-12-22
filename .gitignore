@@ -4,3 +4,5 @@ STUDY_LOG.md
 __pycache__/
 .pytest_cache/
 practice.py
+eval.db
+drill.py
